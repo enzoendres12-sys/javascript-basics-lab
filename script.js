@@ -9,30 +9,30 @@ console.log("Is Enrolled:", isEnrolled);
 
 // 2
 
-let myString = "Hello, JavaScript!";
-console.log("String:", myString);
+let String = "Hello, World!";
+console.log("String:", String);
 
-let myNumber = 42;
-console.log("Number:", myNumber);
+let Number = 42;
+console.log("Number:", Number);
 
-let myBoolean = false;
-console.log("Boolean:", myBoolean);
+let Boolean = false;
+console.log("Boolean:", Boolean);
 
-let myArray = ["apple", "banana", "cherry"];
-console.log("Array:", myArray);
+let Array = ["apple", "banana", "cherry"];
+console.log("Array:", Array);
 
-let myObject = {
+let Object = {
     firstName: "John",
     lastName: "Doe"
 };
-console.log("Object:", myObject);
+console.log("Object:", Object);
 
 // 3. Use Basic Operators
 
 let a = 10;
 let b = 5;
 
-console.log("Addition:", a + b);
+console.log("Add:", a + b);
 console.log("Subtraction:", a - b);
 console.log("Multiplication:", a * b);
 console.log("Division:", a / b);
@@ -40,7 +40,6 @@ console.log("Division:", a / b);
 console.log("Greater than:", a > b);
 console.log("Less than:", a < b);
 console.log("Equal to:", a === b);
-console.log("Not equal to:", a !== b);
 
 let x = true;
 let y = false;
