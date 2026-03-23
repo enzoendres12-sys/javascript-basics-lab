@@ -9,17 +9,17 @@ console.log("Is Enrolled:", isEnrolled);
 
 // 2
 
-let String = "Hello, World!";
-console.log("String:", String);
+let theString = "Hello, World!";
+console.log("String:", theString);
 
-let Number = 42;
-console.log("Number:", Number);
+let theNumber = 42;
+console.log("Number:", theNumber);
 
-let Boolean = false;
-console.log("Boolean:", Boolean);
+let theBoolean = false;
+console.log("Boolean:", theBoolean);
 
-let Array = ["apple", "banana", "cherry"];
-console.log("Array:", Array);
+let theArray = ["apple", "banana", "cherry"];
+console.log("Array:", theArray);
 
 let Object = {
     firstName: "John",
